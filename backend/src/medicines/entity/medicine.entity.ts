@@ -2,15 +2,15 @@ import { Column, Entity, PrimaryGeneratedColumn } from 'typeorm';
 
 @Entity()
 export class Medicine {
-    @PrimaryGeneratedColumn()
-    id: number;
+  @PrimaryGeneratedColumn()
+  id: number;
 
-    @Column()
-    name: string;
+  @Column()
+  name: string;
 
-    @Column('float')
-    price: number;
+  @Column('float')
+  price: number;
 
-    @Column('int')
-    stock: number;
+  @Column('int')
+  stock: number;
 }
